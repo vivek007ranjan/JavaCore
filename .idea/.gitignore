@@ -1,3 +1,57 @@
-# Default ignored files
-/shelf/
-/workspace.xml
+############################
+# IntelliJ IDEA
+############################
+.idea/
+*.iml
+out/
+workspace.xml
+shelf/
+
+############################
+# Build Output Directories
+############################
+/target/
+/build/
+
+############################
+# Logs
+############################
+*.log
+
+############################
+# OS Specific Files
+############################
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+############################
+# Java Specific
+############################
+*.class
+*.jar
+*.war
+*.ear
+
+############################
+# Maven / Gradle
+############################
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+############################
+# Environment Files
+############################
+*.env
+*.properties.local
